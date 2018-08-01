@@ -1,0 +1,3 @@
+To set up your datapack for use in wawla, you should create a new namespace in your datapack folder called wawla, in that a folder named tags, in that a folder named functions, and in that a text document: raycast.json. Please refer to the datapack.json in the datapack to see how to structure it. in the line after "values", write in the name of any function being used with this, such as "namespace:wawla"
+
+
